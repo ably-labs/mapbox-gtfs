@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project is no longer being maintained as of March 2026.
+
 Realtime Vehicle Tracking from Spatiotemporal Updates
 =================
 
